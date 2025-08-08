@@ -1,0 +1,53 @@
+.gallery-main {
+  padding: 40px 20px;
+  min-height: 80vh;
+  background: #faf7ff;
+}
+.gallery-title {
+  text-align: center;
+  color: #6a0dad;
+  margin-bottom: 30px;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+.gallery-event {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+.gallery-event:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 24px rgba(106,13,173,0.12);
+}
+.gallery-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+.contact {
+  text-align: center;
+  margin-top: 40px;
+}
+.contact-btn {
+  background: #6a0dad;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 28px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+.contact-btn:hover {
+  background: #4e0870;
+}

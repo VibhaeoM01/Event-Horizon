@@ -1,0 +1,16 @@
+com\eventhorizon\controller\AuthController.class
+com\eventhorizon\model\User.class
+com\eventhorizon\repository\EventRepository.class
+com\eventhorizon\controller\EventController.class
+com\eventhorizon\dto\EventRequest.class
+com\eventhorizon\dto\RegisterRequest.class
+com\eventhorizon\service\JwtAuthFilter.class
+com\eventhorizon\service\EventService.class
+com\eventhorizon\service\AuthService.class
+com\eventhorizon\repository\UserRepository.class
+com\eventhorizon\service\SecurityConfig.class
+com\eventhorizon\EventHorizonApplication.class
+com\eventhorizon\service\CustomUserDetailsService.class
+com\eventhorizon\dto\LoginRequest.class
+com\eventhorizon\model\Event.class
+com\eventhorizon\service\JwtUtil.class
